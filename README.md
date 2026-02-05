@@ -101,7 +101,13 @@ Each chore includes:
 - Submission received and status updates.
 - Shop purchase and redemption alerts.
 
-### 10) Data model (high level)
+### 10) Subscription and access (2-week free trial)
+- 14-day free trial starts when a household is created.
+- After trial, subscription is required for full access.
+- Parents manage billing; kids remain in the household.
+- If expired, chores and shop become read-only until renewal.
+
+### 11) Data model (high level)
 - Household: id, name, timezone
 - User: id, role, household_id
 - Chore: id, title, description, reward, deadline, criteria
@@ -110,14 +116,15 @@ Each chore includes:
 - Token ledger: user_id, delta, reason
 - Shop item: id, price, stock, redemption_rules
 - Purchase: item_id, user_id, status
+- Subscription: household_id, status, trial_end, plan
 
-### 11) Security and privacy
+### 12) Security and privacy
 - Parental control and approval required for account creation.
 - Photos stored securely; only household members can view.
 - Automatic deletion policies or parent-managed retention.
 - Transparent AI decisions and logs for accountability.
 
-### 12) MVP scope
+### 13) MVP scope
 **Must have**
 - Household creation and role assignment.
 - Chore creation, assignment, deadlines.
@@ -130,7 +137,7 @@ Each chore includes:
 - Multi-photo submissions and before/after comparison.
 - Advanced analytics and weekly reports.
 
-### 13) Future enhancements
+### 14) Future enhancements
 - AR guides for chore steps.
 - Adaptive rewards based on performance.
 - Cross-household leaderboards (optional).
@@ -238,6 +245,11 @@ Parents create a shop of items for token redemption:
 5. Rewards:
    - Tokens credited -> child redeems in shop -> parent fulfills.
 
+### Subscription and trial
+- 14-day free trial per household on first signup.
+- After trial, subscription required to create/assign chores and manage shop.
+- If subscription lapses, household data remains but actions are read-only.
+
 ### Data model (high level)
 - User: id, name, role, environment_id.
 - Environment: id, name, timezone, members.
@@ -246,6 +258,7 @@ Parents create a shop of items for token redemption:
 - TokenLedger: id, user_id, amount, reason, timestamp.
 - ShopItem: id, name, cost, availability, rules.
 - Redemption: id, item_id, user_id, status, timestamp.
+- Subscription: id, environment_id, status, trial_end, plan.
 
 ### Non-functional requirements
 - Privacy: store and protect child photos securely.
