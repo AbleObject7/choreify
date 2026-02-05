@@ -1,6 +1,9 @@
 # choreify
 Lets make doing chores fun for children
 
+## Backend (in progress)
+See `backend/README.md` for the FastAPI backend setup and endpoints.
+
 ## Product plan: Household Chore Gamification App
 
 ### 1) Vision and goals
