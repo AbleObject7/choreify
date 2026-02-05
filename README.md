@@ -104,6 +104,7 @@ Each chore includes:
 ### 10) Subscription and access (2-week free trial)
 - 14-day free trial starts when a household is created.
 - After trial, subscription is required for full access.
+- Subscription price: $17/month.
 - Parents manage billing; kids remain in the household.
 - If expired, chores and shop become read-only until renewal.
 
@@ -247,6 +248,7 @@ Parents create a shop of items for token redemption:
 
 ### Subscription and trial
 - 14-day free trial per household on first signup.
+- Subscription price: $17/month.
 - After trial, subscription required to create/assign chores and manage shop.
 - If subscription lapses, household data remains but actions are read-only.
 
